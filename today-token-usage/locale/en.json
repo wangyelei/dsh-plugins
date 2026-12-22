@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Today's token usage",
+    "description": "Shows the total tokens used today in the top-left corner of the conversation header. The total sums provider-reported input, cache read, cache write and output tokens across all sessions for the current local calendar day. Hover the badge for the breakdown. The Host folds the durable session logs and the badge refreshes every 15 seconds; inherited history from a fork is not counted again."
+  }
+}

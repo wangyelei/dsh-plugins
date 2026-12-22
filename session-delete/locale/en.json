@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds a Delete session action to every Session menu. Confirming permanently removes the selected Session and its subagent sessions from disk, including their logs, projection cache, workspace membership and search index entries. Running work is stopped first; uploaded attachments and workspace files are kept. Sessions opened before this plugin was loaded must be closed by restarting DeepSeek Harness before they can be deleted."
+  }
+}

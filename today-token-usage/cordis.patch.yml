@@ -1,0 +1,3 @@
+- insert:
+    - id: today-token-usage
+      name: '@local/today-token-usage'
